@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+  <h1>Dynamic Image Gallery</h1>
+
+<form id="addImageForm">
+  <input type="text" id="imgURL" placeholder="https://... or images/photo.jpg" required>
+  <input type="text" id="imgTitle" placeholder="Title" required>
+  <select id="imgCategory" required>
+    <option value="" disabled selected>Select a category</option>
+    <option value="Nature">Nature</option>
+    <option value="Architecture">Architecture</option>
+    <option value="Animals">Animals</option>
+  </select>
+
+  <input type="text" id="imgDesc" placeholder="Description" required>
+  <button type="submit">Add Image</button>
+</form>
+
+  <div id="filterButtons">
+    <button type="button" data-filter="all" class="filter-btn active">All</button>
+    <button type="button" data-filter="Nature" class="filter-btn">Nature</button>
+    <button type="button" data-filter="Architecture" class="filter-btn">Architecture</button>
+    <button type="button" data-filter="Animals" class="filter-btn">Animals</button>
+  </div>
+
+  <div id="gallery"></div>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button type="button" id="closeModal" class="close-btn">&times;</button>
+      <img id="modalImg" src="" alt="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  </div>
+</body>
+</html>
