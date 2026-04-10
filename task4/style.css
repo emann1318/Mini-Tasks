@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 12px;
+  min-height: 100vh;
+  background: #fafafa;
+}
+
+.page-wrap {
+  max-width: 100%;
+  margin: 0 auto;
+  background: #fff;
+  padding: 16px 14px 28px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.page-wrap h1 {
+  font-size: 1.35rem;
+  margin-top: 0;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.controls label input {
+  padding: 10px 12px;
+  font-size: 16px;
+  max-width: 100%;
+}
+
+#genBtn {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.error {
+  color: red;
+  min-height: 1.2em;
+  font-size: 14px;
+}
+
+#tableWrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 12px;
+  max-width: 100%;
+}
+
+#tableWrap table {
+  border-collapse: collapse;
+  margin-top: 4px;
+}
+
+#tableWrap td {
+  border: 1px solid #333;
+  padding: 8px;
+  min-width: 64px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.row-even {
+  background: #e8e8e8;
+}
+
+.row-odd {
+  background: #ffffff;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .page-wrap {
+    max-width: 720px;
+    padding: 22px 24px 32px;
+  }
+
+  .page-wrap h1 {
+    font-size: 1.55rem;
+  }
+
+  .controls {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+  }
+
+  .controls label {
+    flex: 0 1 auto;
+  }
+
+  .controls label input {
+    width: 100px;
+  }
+
+  #genBtn {
+    width: auto;
+    margin-top: 0;
+    align-self: flex-end;
+  }
+
+  #tableWrap td {
+    padding: 10px;
+    min-width: 72px;
+    font-size: 14px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  body {
+    padding: 20px;
+  }
+
+  .page-wrap {
+    max-width: 960px;
+    padding: 28px 32px 40px;
+  }
+
+  .page-wrap h1 {
+    font-size: 1.75rem;
+  }
+
+  #tableWrap td {
+    min-width: 80px;
+    padding: 12px;
+  }
+}

@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 12px;
+  min-height: 100vh;
+  background: #f0f0f0;
+}
+
+.page-wrap {
+  max-width: 100%;
+  margin: 0 auto;
+  background: #fff;
+  padding: 16px 14px 28px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.page-wrap h1 {
+  font-size: 1.35rem;
+  margin-top: 0;
+}
+
+#addForm {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#addForm input,
+#addForm select {
+  width: 100%;
+}
+
+#addForm input,
+#addForm select {
+  padding: 10px 12px;
+}
+
+#addBtn {
+  width: 100%;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#board {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.column {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #ccc;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.column h2 {
+  font-size: 1.1rem;
+  margin-top: 0;
+}
+
+.task-list {
+  min-height: 100px;
+  padding: 8px;
+  background: #fff;
+  border: 1px dashed #aaa;
+  border-radius: 4px;
+}
+
+.task-card {
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #333;
+  cursor: grab;
+  background: white;
+  border-radius: 4px;
+}
+
+.task-card.priority-low {
+  border-left: 6px solid #4caf50;
+}
+
+.task-card.priority-medium {
+  border-left: 6px solid #ff9800;
+}
+
+.task-card.priority-high {
+  border-left: 6px solid #f44336;
+}
+
+.task-card button {
+  margin-top: 8px;
+  font-size: 14px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.task-list.drag-over {
+  background: #e3f2fd;
+}
+
+
+@media (min-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .page-wrap {
+    max-width: 900px;
+    padding: 20px 20px 32px;
+  }
+
+  .page-wrap h1 {
+    font-size: 1.55rem;
+  }
+
+  #addForm {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  #addForm input[type="text"] {
+    flex: 2 1 200px;
+    width: auto;
+  }
+
+  #addForm select {
+    flex: 0 1 140px;
+    width: auto;
+  }
+
+  #addBtn {
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  #board {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .column {
+    flex: 1 1 calc(50% - 8px);
+    min-width: 260px;
+  }
+}
+
+
+@media (min-width: 900px) {
+  body {
+    padding: 20px;
+  }
+
+  .page-wrap {
+    max-width: 1100px;
+    padding: 24px 26px 40px;
+  }
+
+  .page-wrap h1 {
+    font-size: 1.75rem;
+  }
+
+  #board {
+    flex-wrap: nowrap;
+  }
+
+  .column {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

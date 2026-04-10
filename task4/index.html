@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+  <h1>Dynamic Table Generator</h1>
+
+  <div class="controls">
+  <label>
+    Rows:
+    <input type="number" id="rowsInput" min="1" max="30" value="3">
+  </label>
+  <label>
+    Columns:
+    <input type="number" id="colsInput" min="1" max="10" value="4">
+  </label>
+  <button type="button" id="genBtn">Generate table</button>
+  </div>
+  <p id="errorMsg" class="error"></p>
+
+  <div id="tableWrap"></div>
+
+  <script src="script.js"></script>
+  </div>
+</body>
+</html>

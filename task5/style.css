@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 12px;
+  background: #f2f2f2;
+}
+
+.page-wrap {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 18px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Title Section */
+.panel-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  text-align: left;
+}
+
+
+.search-bar {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.search-bar:focus {
+  outline: none;
+  border-color: #999999;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+  border: 1px solid #d0d0d0;
+  vertical-align: top;
+}
+
+th {
+  background: #e8e8e8;
+  border-bottom: 1px solid #cfcfcf;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  display: inline-block;
+  width: 22px;
+  text-align: center;
+  margin-right: 6px;
+  cursor: pointer;
+  user-select: none;
+  color: #222;
+}
+
+.student-row td:first-child {
+  font-weight: bold;
+}
+
+.course-row td:first-child {
+  color: #666;
+}
+
+.hidden-row {
+  display: none;
+}
+
+/* Score highlight */
+.score-bad {
+  background: #ffcccc; /* red background */
+  font-weight: bold;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .page-wrap {
+    max-width: 900px;
+    padding: 22px 24px;
+  }
+
+  .panel-title {
+    font-size: 22px;
+    margin-bottom: 14px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  body {
+    padding: 24px;
+  }
+
+  .page-wrap {
+    max-width: 1100px;
+    padding: 28px 32px;
+  }
+
+  table {
+    min-width: 0;
+  }
+
+  th,
+  td {
+    padding: 12px 14px;
+  }
+}
